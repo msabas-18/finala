@@ -1,0 +1,5 @@
+digraph G {graph [rankdir=LR, bgcolor="white", pad="0.1", nodesep="0.28",ranksep="0.48", dpi=180]; node [shape=box,style="filled,rounded",color="#648777",fillcolor="#E7F0EB",fontname="DejaVu Sans",fontsize=12,margin="0.13,0.10"];edge [color="#567066",fontname="DejaVu Sans",fontsize=10,arrowsize=.65];
+u[label="Usuario"] ; g[label="Gestor"];
+subgraph cluster_s {label="MuscuGuía Web"; color="#B4D0C0"; style="rounded"; w[label="Web\nReact / TypeScript\nCatálogo + Administración",fillcolor="#D5E7F5"]; a[label="API REST\nPython http.server",fillcolor="#D5E7F5"]; d[label="SQLite\nCatálogo + hash",shape=cylinder,fillcolor="#F0E4CB"]; f[label="Archivos\nPNG/JPG propios",shape=folder,fillcolor="#F0E4CB"]; w->a[label="JSON/HTTP · Bearer"]; a->d[label="sqlite3 / SQL"]; a->f[label="File I/O"]; a->w[label="HTML / CSS / JS",constraint=false];}
+u->w[label="Consulta"]; g->w[label="Administra"]; {rank=same;u;g}
+}

@@ -1,0 +1,6 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.1", nodesep="0.28",ranksep="0.48", dpi=180]; node [shape=box,style="filled,rounded",color="#648777",fillcolor="#E7F0EB",fontname="DejaVu Sans",fontsize=12,margin="0.13,0.10"];edge [color="#567066",fontname="DejaVu Sans",fontsize=10,arrowsize=.65];
+w[label="Web React",fillcolor="#DDECE5"]; db[label="SQLite",shape=cylinder,fillcolor="#F0E4CB"]; fs[label="Archivos",shape=folder,fillcolor="#F0E4CB"];
+subgraph cluster_a {label="API REST Python";color="#B4D0C0";style="rounded";h[label="Handler\nRutas REST / errores"]; c[label="CatalogoFacade\nConsultas"]; a[label="GestionContenido\n+ comandos"]; s[label="SeguridadAdmin\nHash + sesiones"]; m[label="Multimedia\nEstrategias de imagen"]; r[label="RepositorioSQLite\nPuertos lectura/escritura"]; d[label="Dominio\nFabricaEjercicio"];
+h->c[label="Consulta"];h->a[label="CRUD"];h->s[label="Valida"];h->m[label="Sube imagen"];c->r[label="Lee"];a->r[label="Persiste"];a->d[label="Construye"];a->m[label="Comprueba"];r->d[label="Reconstruye"];s->r[label="Hash"]; }
+w->h[label="HTTP"]; r->db[label="SQL"]; m->fs[label="File I/O"]; h->fs[label="Sirve",constraint=false];
+}

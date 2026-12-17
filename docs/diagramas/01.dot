@@ -1,0 +1,5 @@
+digraph G {graph [rankdir=LR, bgcolor="white", pad="0.1", nodesep="0.28",ranksep="0.48", dpi=180]; node [shape=box,style="filled,rounded",color="#648777",fillcolor="#E7F0EB",fontname="DejaVu Sans",fontsize=12,margin="0.13,0.10"];edge [color="#567066",fontname="DejaVu Sans",fontsize=10,arrowsize=.65];
+u[label="Usuario anónimo\n[Persona]",fillcolor="#DDECE5"]; g[label="Gestor de contenido\n[Persona]",fillcolor="#DDECE5"];
+s[label="MuscuGuía Web\n[Sistema de software]\nCatálogo educativo por zonas\nGuías y alertas",fillcolor="#D5E7F5"];
+u->s[label="Consulta sin cuenta"]; g->s[label="Autentica y administra"]; {rank=same;u;g}
+}

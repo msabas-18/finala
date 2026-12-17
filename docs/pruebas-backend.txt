@@ -1,0 +1,34 @@
+test_crud_persistencia (backend.tests.test_api.ApiTest.test_crud_persistencia) ... 127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/login HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/ejercicios HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "GET /api/grupos/1/ejercicios HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "PUT /api/admin/ejercicios/5 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "DELETE /api/admin/ejercicios/5 HTTP/1.1" 204 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "DELETE /api/admin/ejercicios/5 HTTP/1.1" 404 -
+ok
+test_media (backend.tests.test_api.ApiTest.test_media) ... 127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/login HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/media HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "GET /media/8c4d9b2d5b30f2c8fccb1ceb38f3b14e.png HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/ejercicios HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "POST /api/admin/media HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 23:02:35] "GET /media/../catalogo.db HTTP/1.1" 404 -
+ok
+test_publico_y_catalogo (backend.tests.test_api.ApiTest.test_publico_y_catalogo) ... 127.0.0.1 - - [16/Dec/2026 23:02:36] "GET /api/grupos HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "GET /api/grupos/3/ejercicios HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "GET /api/grupos/999/ejercicios HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "GET /api/admin/ejercicios HTTP/1.1" 401 -
+ok
+test_validacion_y_sesion (backend.tests.test_api.ApiTest.test_validacion_y_sesion) ... 127.0.0.1 - - [16/Dec/2026 23:02:36] "POST /api/admin/login HTTP/1.1" 401 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "POST /api/admin/login HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "POST /api/admin/ejercicios HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "POST /api/admin/logout HTTP/1.1" 204 -
+127.0.0.1 - - [16/Dec/2026 23:02:36] "GET /api/admin/ejercicios HTTP/1.1" 401 -
+ok
+test_grupo_invalido (backend.tests.test_domain.DominioTest.test_grupo_invalido) ... ok
+test_orden_de_pasos (backend.tests.test_domain.DominioTest.test_orden_de_pasos) ... ok
+test_orden_duplicado (backend.tests.test_domain.DominioTest.test_orden_duplicado) ... ok
+test_sin_guia (backend.tests.test_domain.DominioTest.test_sin_guia) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.294s
+
+OK

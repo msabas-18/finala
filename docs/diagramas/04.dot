@@ -1,0 +1,8 @@
+digraph G {graph [rankdir=TB, bgcolor="white", pad="0.1", nodesep="0.28",ranksep="0.48", dpi=180]; node [shape=box,style="filled,rounded",color="#648777",fillcolor="#E7F0EB",fontname="DejaVu Sans",fontsize=12,margin="0.13,0.10"];edge [color="#567066",fontname="DejaVu Sans",fontsize=10,arrowsize=.65];
+node [shape=record,fontsize=10];
+g[label="{GrupoMuscular|id; nombre; zonaCorporal\lmusculos: tuple\l}"]; mu[label="{Musculo|id; nombreComun; nombreAnatomico\l|obtener_ejercicios()\l}"];
+e[label="{Ejercicio|id; nombre; grupoId; dificultad\lparticipaciones; _guia; _alertas\l|obtener_guia(); obtener_alertas()\l}",fillcolor="#D5E7F5"];
+p[label="{ParticipacionMuscular|musculoId; rol; observacion\l}"];gu[label="{GuiaTecnica|posturaInicial; fuente; fechaRevision\lpasos: tuple\l|obtener_pasos_ordenados()\l}"];
+pa[label="{PasoGuia|orden; instruccion; respiracion\lrecurso: opcional\l}"]; al[label="{AlertaPostural|errorComun; riesgo; correccion; fuente\l}"]; re[label="{RecursoMultimedia|ruta; tipo; textoAlternativo\l|obtener_url()\l}"]; n[label="{NivelDificultad (Enum)|PRINCIPIANTE; INTERMEDIO; AVANZADO\l}"]; f[label="{FabricaEjercicio|crear(datos, grupos, id)\l}"];
+g->mu[label="1 : 1..*",dir=both,arrowtail=diamond,arrowhead=none]; e->p[label="1 : 1..*",dir=both,arrowtail=diamond,arrowhead=none]; p->mu[label="0..* : 1 (id)",style=dashed]; e->g[label="0..* : 1 (id)",style=dashed]; e->gu[label="1 : 1",dir=both,arrowtail=diamond,arrowhead=none];gu->pa[label="1 : 1..*",dir=both,arrowtail=diamond,arrowhead=none]; e->al[label="1 : 0..*",dir=both,arrowtail=diamond,arrowhead=none];pa->re[label="1 : 0..1",dir=both,arrowtail=diamond,arrowhead=none];e->n[label="clasifica"];f->e[label="crea",style=dashed];
+}

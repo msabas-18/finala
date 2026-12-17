@@ -1,0 +1,53 @@
+test_grupo_invalido (backend.tests.test_domain.DominioTest.test_grupo_invalido) ... ERROR
+test_orden_de_pasos (backend.tests.test_domain.DominioTest.test_orden_de_pasos) ... ERROR
+test_orden_duplicado (backend.tests.test_domain.DominioTest.test_orden_duplicado) ... ERROR
+test_sin_guia (backend.tests.test_domain.DominioTest.test_sin_guia) ... ERROR
+
+======================================================================
+ERROR: test_grupo_invalido (backend.tests.test_domain.DominioTest.test_grupo_invalido)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/tests/test_domain.py", line 24, in test_grupo_invalido
+    with self.assertRaises(ErrorDominio): FabricaEjercicio.crear(d,GRUPOS)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/domain.py", line 7, in crear
+    raise NotImplementedError
+NotImplementedError
+
+======================================================================
+ERROR: test_orden_de_pasos (backend.tests.test_domain.DominioTest.test_orden_de_pasos)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/tests/test_domain.py", line 14, in test_orden_de_pasos
+    e=FabricaEjercicio.crear(ficha(),GRUPOS)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/domain.py", line 7, in crear
+    raise NotImplementedError
+NotImplementedError
+
+======================================================================
+ERROR: test_orden_duplicado (backend.tests.test_domain.DominioTest.test_orden_duplicado)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/tests/test_domain.py", line 21, in test_orden_duplicado
+    with self.assertRaises(ErrorDominio): FabricaEjercicio.crear(d,GRUPOS)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/domain.py", line 7, in crear
+    raise NotImplementedError
+NotImplementedError
+
+======================================================================
+ERROR: test_sin_guia (backend.tests.test_domain.DominioTest.test_sin_guia)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/tests/test_domain.py", line 18, in test_sin_guia
+    with self.assertRaises(ErrorDominio): FabricaEjercicio.crear(d,GRUPOS)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/c74ca9f3e8cf/build/MuscuGuiaWeb/backend/domain.py", line 7, in crear
+    raise NotImplementedError
+NotImplementedError
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.003s
+
+FAILED (errors=4)

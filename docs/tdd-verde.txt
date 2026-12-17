@@ -1,0 +1,9 @@
+test_grupo_invalido (backend.tests.test_domain.DominioTest.test_grupo_invalido) ... ok
+test_orden_de_pasos (backend.tests.test_domain.DominioTest.test_orden_de_pasos) ... ok
+test_orden_duplicado (backend.tests.test_domain.DominioTest.test_orden_duplicado) ... ok
+test_sin_guia (backend.tests.test_domain.DominioTest.test_sin_guia) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
